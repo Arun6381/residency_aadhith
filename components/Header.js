@@ -22,7 +22,10 @@ export default function Header() {
   return (
     <header>
       <div className="wrap">
-        <Link className="brand" href="/">{HOTEL.name}<small>Udumalpet</small></Link>
+        <Link className="brand" href="/">
+          <img className="brand-logo" src="/favicon.png" alt="" width="40" height="40" loading="lazy" decoding="async" />
+          <span>{HOTEL.name}<small>Udumalpet</small></span>
+        </Link>
         <button type="button" className="menu-btn" aria-expanded={open} aria-controls="main-nav"
           aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen(!open)}>
           <svg viewBox="0 0 24 24" width="26" height="26" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">

@@ -12,6 +12,11 @@ import Header from "../components/Header";
 export const metadata = {
   title: { default: "Aadhith Residency, Udumalpet", template: "%s | Aadhith Residency" },
   description: "AC rooms and family rooms on the Munnar - Udumalpet Road, Udumalpet, Tamil Nadu.",
+  icons: {
+    icon: "/favicon.png",
+    shortcut: "/favicon.png",
+    apple: "/favicon.png",
+  },
 };
 
 export default function RootLayout({ children }) {

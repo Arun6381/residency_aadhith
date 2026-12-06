@@ -1,11 +1,14 @@
+import Link from "next/link";
 import PageHead from "../../components/PageHead";
 import PhotoGrid from "../../components/PhotoGrid";
-import { photosIn } from "../../lib/photos";
+import { HOTEL, OWNER } from "../../data/site";
+import { photosIn, publicPhotosIn } from "../../lib/photos";
 
 export const metadata = { title: "About" };
 
 export default function About() {
   const photos = photosIn("Hotel-images");
+  const ownerPhoto = publicPhotosIn("owner")[0];
 
   return (
     <>
@@ -20,6 +23,26 @@ export default function About() {
           <li><b>On the Munnar route</b>An easy stop before or after the hills.</li>
           <li><b>House rules</b>Smoking and alcohol are not allowed.</li>
         </ul>
+      </section>
+      <section className="wrap" style={{ paddingTop: 0 }}>
+        <p className="kicker">Leadership</p>
+        <h2>Meet the owner</h2>
+        <div className="owner-card">
+          {ownerPhoto && (
+            <div className="owner-photo">
+              <img src={ownerPhoto} alt={OWNER.name} loading="lazy" decoding="async" />
+            </div>
+          )}
+          <div className="owner-info">
+            <h3>{OWNER.name}</h3>
+            <p className="owner-role">{OWNER.role} · {HOTEL.name}</p>
+            <p>{OWNER.note}</p>
+            <div className="row">
+              <a className="btn" href={`tel:${HOTEL.phoneLink}`}>Call {HOTEL.phone}</a>
+              <Link className="btn alt" href="/contact/">Contact us</Link>
+            </div>
+          </div>
+        </div>
       </section>
       {photos.length > 0 && (
         <section className="wrap" style={{ paddingTop: 0 }}>

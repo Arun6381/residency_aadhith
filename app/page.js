@@ -3,6 +3,7 @@ import path from "node:path";
 import Link from "next/link";
 import Marquee from "../components/Marquee";
 import RoomList from "../components/RoomList";
+import Amenities from "../components/Amenities";
 
 export default function Home() {
   // Save a wide photo of the building as public/hero.jpg to use it as the banner
@@ -51,6 +52,11 @@ export default function Home() {
         <p className="kicker">Accommodation</p>
         <h2>Our rooms</h2>
         <RoomList />
+      </section>
+      <section className="wrap" style={{ paddingTop: 0 }}>
+        <p className="kicker">Facilities</p>
+        <h2>Amenities at Aadhith Residency</h2>
+        <Amenities />
       </section>
     </>
   );
