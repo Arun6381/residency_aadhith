@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 
 // Elements that rise into view as the visitor scrolls
-const TARGETS = "main section h1, main section h2, main section > p, .facts li, .room, .amenities, .owner-card, .photo-card, .map, .talk, footer .cols";
+const TARGETS = "main section h1, main section h2, main section > p, .exp-banner, .facts li, .room, .amenities, .reviews-head, .review-card, .owner-card, .photo-card, .map, .talk, footer .cols";
 
 export default function Motion() {
   const path = usePathname();

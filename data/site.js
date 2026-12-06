@@ -10,7 +10,8 @@ export const HOTEL = {
 export const OWNER = {
   name: "V. Ramakrishnan",
   role: "Owner",
-  note: "Committed to offering families, wedding guests, and Munnar travellers a calm, clean, and welcoming stay on the Udumalpet – Munnar Road.",
+  experience: "5+ Years Experience",
+  note: "With over five years of experience in hospitality, committed to offering families, wedding guests, and Munnar travellers a calm, clean, and welcoming stay on the Udumalpet – Munnar Road.",
 };
 
 // Paste your direct Aadhith Residency listing URLs for Goibibo and MakeMyTrip here.
@@ -65,4 +66,30 @@ export const AMENITIES = {
       "Hot & Cold Water",
     ],
   },
+};
+
+export const REVIEWS = {
+  rating: "5.0",
+  outOf: "5",
+  platforms: "Google, Goibibo & MakeMyTrip",
+  items: [
+    {
+      source: "Google Review",
+      title: "Clean rooms & pleasant stay",
+      quote: "Well-maintained AC rooms and neat bathrooms with friendly staff and a calm, family-friendly atmosphere.",
+      rating: 5,
+    },
+    {
+      source: "Goibibo",
+      title: "Peaceful stop on the Munnar road",
+      quote: "Convenient location on the Munnar – Udumalpet Road with free on-site private parking and quiet surroundings.",
+      rating: 5,
+    },
+    {
+      source: "MakeMyTrip",
+      title: "Warm hospitality & helpful service",
+      quote: "Responsive host and accommodating service for families, event guests, and travellers heading toward Munnar.",
+      rating: 5,
+    },
+  ],
 };

@@ -19,6 +19,7 @@ export default function About() {
         <p>Aadhith Residency is on the Munnar – Udumalpet Road in Udumalpet, Tamil Nadu, with greenery around the property.</p>
         <p>It suits families visiting for functions, pilgrims heading to Udumalai Thirupathi temple, and travellers breaking the drive to Munnar.</p>
         <ul className="facts">
+          <li><b>5+ years experience</b>Over five years of trusted hospitality serving families and Munnar travellers in Udumalpet.</li>
           <li><b>Near the auditorium</b>Close to Kiruthi Senthil Auditorium, handy for wedding guests.</li>
           <li><b>On the Munnar route</b>An easy stop before or after the hills.</li>
           <li><b>House rules</b>Smoking and alcohol are not allowed.</li>
@@ -35,7 +36,7 @@ export default function About() {
           )}
           <div className="owner-info">
             <h3>{OWNER.name}</h3>
-            <p className="owner-role">{OWNER.role} · {HOTEL.name}</p>
+            <p className="owner-role">{OWNER.role} · {HOTEL.name} · {OWNER.experience}</p>
             <p>{OWNER.note}</p>
             <div className="row">
               <a className="btn" href={`tel:${HOTEL.phoneLink}`}>Call {HOTEL.phone}</a>

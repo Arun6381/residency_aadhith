@@ -70,6 +70,9 @@ nav a:hover,nav a[aria-current]{border-bottom-color:var(--accent)}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:36px;margin:28px 0 0;padding:0;list-style:none}
 .facts li{padding-top:18px;border-top:1px solid var(--ink);color:var(--soft)}
 .facts b{display:block;margin-bottom:6px;color:var(--ink);font:600 1.5rem/1.2 "Cormorant Garamond",Georgia,serif}
+.exp-banner{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:20px;padding:16px 20px;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent)}
+.exp-banner strong{color:var(--link);font:700 1.25rem/1.2 "Cormorant Garamond",Georgia,serif;letter-spacing:.02em}
+.exp-banner span{color:var(--soft);font-size:.95rem}
 
 /* ---------- Amenities ---------- */
 .amenities{margin-top:28px;background:var(--paper);border:1px solid var(--line);padding:clamp(20px,3vw,32px)}
@@ -86,6 +89,20 @@ nav a:hover,nav a[aria-current]{border-bottom-color:var(--accent)}
 .amenity-wide ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px}
 .amenity-group li{display:flex;align-items:baseline;gap:8px}
 .amenity-group li::before{content:"•";color:var(--accent);font-weight:700}
+
+/* ---------- Reviews ---------- */
+.reviews{margin-top:28px;display:grid;gap:24px}
+.reviews-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;padding:clamp(18px,3vw,26px);background:var(--paper);border:1px solid var(--line)}
+.reviews-score{display:flex;align-items:center;gap:16px}
+.reviews-score strong{font:700 clamp(2rem,4vw,2.6rem)/1 "Cormorant Garamond",Georgia,serif;color:var(--ink)}
+.reviews-score p{margin:4px 0 0;color:var(--soft);font-size:.92rem}
+.stars{display:inline-flex;gap:3px;color:var(--accent)}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.review-card{display:flex;flex-direction:column;gap:12px;padding:24px;background:var(--paper);border:1px solid var(--line)}
+.review-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.review-source{color:var(--link);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.review-card h3{margin:0;font-size:1.4rem}
+.review-card p{margin:0;color:var(--soft);font-size:.95rem}
 
 /* ---------- Rooms ---------- */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px 28px;margin-top:28px}
@@ -193,6 +210,7 @@ footer a:hover{color:var(--foot)}
 
 /* ---------- Screen sizes ---------- */
 @media (max-width:860px){
+  .review-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
   .owner-card{grid-template-columns:minmax(160px,200px) 1fr;gap:24px}
   .photo-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
   .amenity-cols{grid-template-columns:1fr}
@@ -207,6 +225,7 @@ footer a:hover{color:var(--foot)}
   section.wrap,.section{padding-block:52px}
 }
 @media (max-width:640px){
+  .reviews-head .btn{width:100%}
   .owner-card{grid-template-columns:1fr;text-align:center;gap:20px}
   .owner-photo{width:min(220px,100%);margin-inline:auto;border-radius:4px}
   .owner-info p{margin-inline:auto}

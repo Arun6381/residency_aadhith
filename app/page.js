@@ -4,6 +4,7 @@ import Link from "next/link";
 import Marquee from "../components/Marquee";
 import RoomList from "../components/RoomList";
 import Amenities from "../components/Amenities";
+import Reviews from "../components/Reviews";
 
 export default function Home() {
   // Save a wide photo of the building as public/hero.jpg to use it as the banner
@@ -41,6 +42,10 @@ export default function Home() {
       <section className="wrap">
         <p className="kicker">Your stay</p>
         <h2>Why stay with us</h2>
+        <div className="exp-banner">
+          <strong>5+ Years Experience</strong>
+          <span>Over five years of trusted hospitality welcoming families, wedding guests, and Munnar travellers.</span>
+        </div>
         <ul className="facts">
           <li><b>Family friendly</b>Room choices for couples, small families and large families.</li>
           <li><b>Open 24 hours</b>Arrive when your journey brings you.</li>
@@ -57,6 +62,11 @@ export default function Home() {
         <p className="kicker">Facilities</p>
         <h2>Amenities at Aadhith Residency</h2>
         <Amenities />
+      </section>
+      <section className="wrap" style={{ paddingTop: 0 }}>
+        <p className="kicker">Guest feedback</p>
+        <h2>Guest reviews</h2>
+        <Reviews />
       </section>
     </>
   );
