@@ -3,8 +3,8 @@ import path from "node:path";
 
 // ---- Settings ----
 const FOLDER = "rooms/Hotel-images"; // inside the public folder
-const MAX = 2;                       // most photos the banner will use
-const PICK = ["Aadhith Residency.png", "Hotalimage1.png"];                     // optional: choose photos and their order, e.g. ["front.jpg.jpeg", "Aadhith Residency.png"]
+const MAX = 1;                       // most photos the banner will use
+const PICK = ["Aadhith Residency.png"];                     // optional: choose photos and their order, e.g. ["front.jpg.jpeg", "Aadhith Residency.png"]
 // With PICK empty, the first MAX photos in file name order are used.
 
 export function heroPhotoList() {

@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="wrap cols">
         <div>
           <h4>{HOTEL.name}</h4>
-          <p>AC rooms for couples and families on the Munnar – Udumalpet Road.</p>
+          <p>AC rooms for couples and families on the Udumalpet - Munnar Road.</p>
         </div>
         <div>
           <h4>Explore</h4>
@@ -26,7 +26,7 @@ export default function Footer() {
         <div>
           <h4>Contact</h4>
           <ul>
-            <li>Munnar – Udumalpet Road, Udumalpet 642112</li>
+            <li>Udumalpet - Munnar Road, Udumalpet 642112</li>
             <li><a href={`tel:${HOTEL.phoneLink}`}>{HOTEL.phone}</a></li>
             <li><a href={HOTEL.map} target="_blank" rel="noopener noreferrer">Get directions</a></li>
           </ul>

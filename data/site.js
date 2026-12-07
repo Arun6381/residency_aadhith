@@ -84,7 +84,7 @@ export const REVIEWS = {
     {
       source: "Goibibo",
       title: "Peaceful stop on the Munnar road",
-      quote: "Convenient location on the Munnar – Udumalpet Road with free on-site private parking and quiet surroundings.",
+      quote: "Convenient location on the Udumalpet - Munnar Road with free on-site private parking and quiet surroundings.",
       rating: 5,
     },
     {

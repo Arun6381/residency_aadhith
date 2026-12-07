@@ -1,5 +1,5 @@
 // Google's embedded map. It needs no API key and shows its own place card.
-const QUERY = encodeURIComponent("Aadhith Residency, Munnar - Udumalpet Road, near Kiruthi Senthil Auditorium, Udumalpet, Tamil Nadu 642112");
+const QUERY = encodeURIComponent("Aadhith Residency, Udumalpet - Munnar Road, near Kirthi Senthil Auditorium, Udumalpet, Tamil Nadu 642112");
 
 export default function LocationMap() {
   return (

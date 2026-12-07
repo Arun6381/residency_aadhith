@@ -29,17 +29,17 @@ header .wrap{position:relative;display:flex;flex-wrap:wrap;align-items:center;ga
   gap: 12px;
   margin-right: auto;
   text-decoration: none;
-  font: 700 1.9rem/1 "Cormorant Garamond", Georgia, serif
+  font: 800 2rem/1 "Cormorant Garamond", Georgia, serif
 }
 
 .brand-logo {
   flex: none;
-  width: 65px;
-  height: 65px;
+  width: 80px;
+    height: 80px;
   object-fit: contain;
   border-radius: 6px;
   background: #fff;
-  padding: 2px;
+  padding: 1px;
   border: 1px solid var(--line)
 }
 
@@ -47,7 +47,7 @@ header .wrap{position:relative;display:flex;flex-wrap:wrap;align-items:center;ga
   display: block;
   margin-top: 4px;
   color: var(--link);
-  font: 700 .68rem Mulish, sans-serif;
+  font: 800 .88rem Mulish, sans-serif;
   letter-spacing: .4em;
   text-transform: uppercase
 }

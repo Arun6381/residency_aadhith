@@ -76,7 +76,7 @@ export default function Header() {
     <header className={scrolled || open ? "solid" : ""}>
       <div className="wrap">
         <Link className="brand" href="/">
-          <img className="brand-logo" src="/favicon.png" alt="" width="52" height="52" loading="lazy" decoding="async" />
+          <img className="brand-logo" src="/fa1-Photoroom.png" alt="" width="100" height="100" loading="lazy" decoding="async" />
           <span>{HOTEL.name}<small>Udumalpet</small></span>
         </Link>
         <button type="button" className="menu-btn" aria-expanded={open} aria-controls="main-nav"

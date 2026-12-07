@@ -1,7 +1,7 @@
 import { HOTEL } from "./site";
 
 // The domain. Change it here (or set NEXT_PUBLIC_APP_URL). No slash at the end.
-export const SITE_URL = "https://www.aadhithresidancy.com" || "https://aadhithresidancy.com";
+export const SITE_URL = "https://www.aadhithresidency.com" || "https://aadhithresidency.com";
 
 // Pages listed in sitemap.xml
 export const ALL_PATHS = ["/", "/rooms/", "/photogallarys/", "/about/", "/contact/"];
@@ -12,12 +12,12 @@ export const hotelSchema = {
   "@type": "Hotel",
   name: "Aadhith Residency",
   url: SITE_URL,
-  description: "AC king rooms and family rooms on the Munnar - Udumalpet Road, Udumalpet, Tamil Nadu. Parking, family friendly, open 24 hours.",
+  description: "AC king rooms and family rooms on the Udumalpet - Munnar Road, Udumalpet, Tamil Nadu. Parking, family friendly, open 24 hours.",
   image: [`${SITE_URL}/og.jpg`],
   telephone: HOTEL.phoneLink,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Munnar - Udumalpet Road, near Kiruthi Senthil Auditorium, Bogigoundendasarapatti",
+    streetAddress: "Udumalpet - Munnar Road, near Kirthi Senthil Auditorium",
     addressLocality: "Udumalpet",
     addressRegion: "Tamil Nadu",
     postalCode: "642112",

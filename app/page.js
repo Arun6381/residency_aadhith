@@ -20,7 +20,7 @@ const photos = heroPhotoList();
         <div className="wrap hero-copy">
           <p className="kicker">Udumalpet, Tamil Nadu</p>
           <h1>Rest on the road to Munnar</h1>
-          <p>AC rooms for couples and families on the Munnar – Udumalpet Road, near Kiruthi Senthil Auditorium.</p>
+          <p>AC rooms for couples and families on the Udumalpet - Munnar Road, near Kirthi Senthil Auditorium.</p>
           <div className="row">
             <Link className="btn" href="/rooms/">View rooms</Link>
             <Link className="btn alt" href="/contact/">Contact us</Link>
@@ -40,7 +40,7 @@ const photos = heroPhotoList();
         <div className="wrap">
           <p className="kicker">Udumalpet, Tamil Nadu</p>
           <h1>Rest on the road to Munnar</h1>
-          <p>AC rooms for couples and families on the Munnar – Udumalpet Road, near Kiruthi Senthil Auditorium.</p>
+          <p>AC rooms for couples and families on the Udumalpet - Munnar Road, near Kirthi Senthil Auditorium.</p>
           <div className="row">
             <Link className="btn" href="/rooms/">View rooms</Link>
             <Link className="btn alt" href="/contact/">Contact us</Link>
