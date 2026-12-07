@@ -1,7 +1,7 @@
 import { HOTEL } from "./site";
 
 // The domain. Change it here (or set NEXT_PUBLIC_APP_URL). No slash at the end.
-export const SITE_URL = process.env.NEXT_PUBLIC_APP_URL || "https://aadhithresidancy.com";
+export const SITE_URL = "https://www.aadhithresidancy.com" || "https://aadhithresidancy.com";
 
 // Pages listed in sitemap.xml
 export const ALL_PATHS = ["/", "/rooms/", "/photogallarys/", "/about/", "/contact/"];
