@@ -5,15 +5,38 @@ import Marquee from "../components/Marquee";
 import RoomList from "../components/RoomList";
 import Amenities from "../components/Amenities";
 import Reviews from "../components/Reviews";
+import { heroPhotoList } from "../components/heroPhotoList";
+import HeroPhotos from "../components/HeroPhotos";
 
 export default function Home() {
   // Save a wide photo of the building as public/hero.jpg to use it as the banner
   const hasPhoto = fs.existsSync(path.join(process.cwd(), "public", "hero.jpg"));
   const style = hasPhoto ? { backgroundImage: "linear-gradient(90deg,#000b,#0004), url(/hero.jpg)", color: "#fff" } : undefined;
-
+const photos = heroPhotoList();
   return (
     <>
-      <div className="hero" style={style}>
+        <div className={photos.length ? "hero has-photo" : "hero"}>
+        {photos.length > 0 && <HeroPhotos photos={photos} />}
+        <div className="wrap hero-copy">
+          <p className="kicker">Udumalpet, Tamil Nadu</p>
+          <h1>Rest on the road to Munnar</h1>
+          <p>AC rooms for couples and families on the Munnar – Udumalpet Road, near Kiruthi Senthil Auditorium.</p>
+          <div className="row">
+            <Link className="btn" href="/rooms/">View rooms</Link>
+            <Link className="btn alt" href="/contact/">Contact us</Link>
+          </div>
+        </div>
+        {/* {photos.length > 0 && (
+          <div className="wrap">
+            <div className="book-strip">
+              <div className="tag">Book<span>Direct</span></div>
+              <p>Pick your room, then check dates and today&apos;s price on our booking page.</p>
+              <Link className="btn" href="/rooms/">Check availability</Link>
+            </div>
+          </div>
+        )} */}
+      </div>
+      {/* <div className="hero" style={style}>
         <div className="wrap">
           <p className="kicker">Udumalpet, Tamil Nadu</p>
           <h1>Rest on the road to Munnar</h1>
@@ -23,7 +46,8 @@ export default function Home() {
             <Link className="btn alt" href="/contact/">Contact us</Link>
           </div>
         </div>
-        {/* Western Ghats with turning windmills */}
+         <HeroScene />
+        {/* Western Ghats with turning windmills
         <svg viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
           <path fill="var(--hill1)" d="M0 170 180 70 300 140 460 40 640 150 820 60 1000 140 1200 80V260H0Z" />
           <g stroke="#fff" strokeWidth="5" strokeLinecap="round" fill="none">
@@ -36,8 +60,8 @@ export default function Home() {
           </g>
           <path fill="var(--hill2)" d="M0 210Q200 130 420 200T820 190T1200 180V260H0Z" />
           <path fill="var(--hill3)" d="M0 240Q300 190 600 232T1200 220V260H0Z" />
-        </svg>
-      </div>
+        </svg> 
+      </div> */}
       <Marquee />
       <section className="wrap">
         <p className="kicker">Your stay</p>

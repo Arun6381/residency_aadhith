@@ -1,0 +1,144 @@
+/* ---------- Hero scene (paste at the very END of app/globals.css) ---------- */
+.hero svg.scene {
+    display: block;
+    width: 100%;
+    height: clamp(170px, 28.3vw, 900px)
+}
+
+.cloud ellipse {
+    fill: var(--paper);
+    opacity: .85
+}
+
+.cloud {
+    animation: drift 60s linear infinite
+}
+
+.c2 {
+    animation-duration: 80s;
+    animation-delay: -30s
+}
+
+.c3 {
+    animation-duration: 50s;
+    animation-delay: -12s
+}
+
+@keyframes drift {
+    from {
+        translate: -400px 0
+    }
+
+    to {
+        translate: 900px 0
+    }
+}
+
+.sun {
+    animation: pulse 5s ease-in-out infinite;
+    transform-origin: 1110px 70px
+}
+
+@keyframes pulse {
+    50% {
+        scale: 1.12;
+        opacity: .7
+    }
+}
+
+.win {
+    animation: flick 9s ease-in-out infinite
+}
+
+.door {
+    animation: flick 12s ease-in-out infinite
+}
+
+@keyframes flick {
+
+    0%,
+    70%,
+    100% {
+        opacity: 1
+    }
+
+    76% {
+        opacity: .25
+    }
+
+    84% {
+        opacity: 1
+    }
+
+    90% {
+        opacity: .4
+    }
+}
+
+.board {
+    animation: glow 3s ease-in-out infinite
+}
+
+@keyframes glow {
+    50% {
+        filter: drop-shadow(0 0 8px var(--accent))
+    }
+}
+
+.tree {
+    animation: sway 4s ease-in-out infinite alternate
+}
+
+@keyframes sway {
+    from {
+        rotate: -1.5deg
+    }
+
+    to {
+        rotate: 1.5deg
+    }
+}
+
+.car {
+    animation: drive 16s linear infinite
+}
+
+.beam {
+    opacity: .55
+}
+
+@keyframes drive {
+    from {
+        translate: -140px 0
+    }
+
+    to {
+        translate: 1300px 0
+    }
+}
+
+.dash {
+    animation: road 1.2s linear infinite
+}
+
+@keyframes road {
+    to {
+        stroke-dashoffset: -48
+    }
+}
+
+.blades {
+    animation: spin 6s linear infinite
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    .hero svg * {
+        animation: none !important
+    }
+}

@@ -23,10 +23,40 @@ section.wrap,.section{padding-block:72px}
 /* ---------- Header ---------- */
 header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
 header .wrap{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-block:14px}
-.brand{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font:700 1.55rem/1 "Cormorant Garamond",Georgia,serif}
-.brand-logo{flex:none;width:40px;height:40px;object-fit:contain;border-radius:6px;background:#fff;padding:2px;border:1px solid var(--line)}
-.brand small{display:block;margin-top:4px;color:var(--link);font:700 .6rem Mulish,sans-serif;letter-spacing:.42em;text-transform:uppercase}
-nav{display:flex;gap:28px;margin-right:14px}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: auto;
+  text-decoration: none;
+  font: 700 1.9rem/1 "Cormorant Garamond", Georgia, serif
+}
+
+.brand-logo {
+  flex: none;
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+  padding: 2px;
+  border: 1px solid var(--line)
+}
+
+.brand small {
+  display: block;
+  margin-top: 4px;
+  color: var(--link);
+  font: 700 .68rem Mulish, sans-serif;
+  letter-spacing: .4em;
+  text-transform: uppercase
+}
+
+nav {
+  display: flex;
+  gap: clamp(16px, 2vw, 26px);
+  margin-right: 14px
+}
 nav a{text-decoration:none;padding:6px 0;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid transparent}
 nav a:hover,nav a[aria-current]{border-bottom-color:var(--accent)}
 .menu-btn{display:none;background:none;border:0;color:inherit;width:44px;height:44px;padding:9px;cursor:pointer}
@@ -129,6 +159,64 @@ dd{padding-left:16px;text-align:right;font-weight:700}
 .photo-card img{width:100%;height:100%;object-fit:cover;transition:scale .6s ease}
 .photo-card:hover img{scale:1.06}
 .photo-actions{display:flex;justify-content:center;margin-top:28px}
+.gallery-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 24px 0 36px
+}
+
+.gallery-tab {
+  padding: 10px 18px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 700 .76rem Mulish, sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color .2s, border-color .2s, color .2s
+}
+
+.gallery-tab:hover {
+  border-color: var(--accent);
+  background: var(--tint)
+}
+
+.gallery-tab[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent)
+}
+
+.gallery-section {
+  padding-bottom: 56px
+}
+
+.gallery-section+.gallery-section {
+  border-top: 1px solid var(--line);
+  padding-top: 48px
+}
+
+.video-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16/9;
+  margin-top: 24px;
+  border: 1px solid var(--line);
+  background: var(--tint);
+  overflow: hidden
+}
+
+.video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0
+}
 .arrow{position:absolute;top:50%;translate:0 -50%;width:38px;height:38px;border:0;border-radius:50%;background:#0009;color:#fff;font-size:1.5rem;line-height:1;cursor:pointer}
 .prev{left:10px}.next{right:10px}
 .count{position:absolute;right:10px;bottom:10px;padding:1px 10px;background:#000a;color:#fff;font:.75rem Mulish,sans-serif;pointer-events:none}
@@ -232,11 +320,399 @@ footer a:hover{color:var(--foot)}
   .owner-info .row{justify-content:center}
   .owner-info .btn{width:100%}
 }
-@media (max-width:400px){
-  .brand{font-size:1.3rem;gap:8px}
-  .brand-logo{width:34px;height:34px}
-  .brand small{letter-spacing:.3em}
+@media (max-width:440px) {
+  .brand {
+    font-size: 1.45rem;
+    gap: 8px
+  }
+
+  .brand-logo {
+    width: 48px;
+    height: 48px
+  }
+
+  .brand small {
+    font-size: .6rem;
+    letter-spacing: .26em
+  }
   .picker-btn{padding:0 8px;gap:6px}
 }
 @media (min-width:1800px){html{font-size:20px}body{font-size:20px}.wrap{max-width:1450px}.hero svg{height:min(21.7vw,520px)}}
 @media (min-width:3200px){html{font-size:30px}body{font-size:30px}.wrap{max-width:2300px}.hero svg{height:min(21.7vw,820px)}}
+/* ---------- Hero scene (paste at the very END of app/globals.css) ---------- */
+.hero svg.scene {
+  display: block;
+  width: 100%;
+  height: clamp(170px, 28.3vw, 900px)
+}
+
+.cloud ellipse {
+  fill: var(--paper);
+  opacity: .85
+}
+
+.cloud {
+  animation: drift 60s linear infinite
+}
+
+.c2 {
+  animation-duration: 80s;
+  animation-delay: -30s
+}
+
+.c3 {
+  animation-duration: 50s;
+  animation-delay: -12s
+}
+
+@keyframes drift {
+  from {
+    translate: -400px 0
+  }
+
+  to {
+    translate: 900px 0
+  }
+}
+
+.sun {
+  animation: pulse 5s ease-in-out infinite;
+  transform-origin: 1110px 70px
+}
+
+@keyframes pulse {
+  50% {
+    scale: 1.12;
+    opacity: .7
+  }
+}
+
+.win {
+  animation: flick 9s ease-in-out infinite
+}
+
+.door {
+  animation: flick 12s ease-in-out infinite
+}
+
+@keyframes flick {
+
+  0%,
+  70%,
+  100% {
+    opacity: 1
+  }
+
+  76% {
+    opacity: .25
+  }
+
+  84% {
+    opacity: 1
+  }
+
+  90% {
+    opacity: .4
+  }
+}
+
+.board {
+  animation: glow 3s ease-in-out infinite
+}
+
+@keyframes glow {
+  50% {
+    filter: drop-shadow(0 0 8px var(--accent))
+  }
+}
+
+.tree {
+  animation: sway 4s ease-in-out infinite alternate
+}
+
+@keyframes sway {
+  from {
+    rotate: -1.5deg
+  }
+
+  to {
+    rotate: 1.5deg
+  }
+}
+
+.car {
+  animation: drive 16s linear infinite
+}
+
+.beam {
+  opacity: .55
+}
+
+@keyframes drive {
+  from {
+    translate: -140px 0
+  }
+
+  to {
+    translate: 1300px 0
+  }
+}
+
+.dash {
+  animation: road 1.2s linear infinite
+}
+
+@keyframes road {
+  to {
+    stroke-dashoffset: -48
+  }
+}
+
+.blades {
+  animation: spin 6s linear infinite
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg)
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .hero svg * {
+    animation: none !important
+  }
+}
+
+/* ---------- Home banner with your photos (paste at the END of app/globals.css) ---------- */
+/* If you pasted an earlier "Hero with your own photos" block, delete it and use this one. */
+.hero.has-photo {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  color: #fff;
+  background: #10161d
+}
+
+.hero.has-photo>.wrap {
+  position: relative;
+  z-index: 2;
+  width: 100%
+}
+
+.hero.has-photo .hero-copy {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-block: 100px 28px
+}
+
+.hero.has-photo h1 {
+  max-width: 12em;
+  font-size: clamp(2.4rem, 5.2vw, 4.4rem);
+  font-weight: 600;
+  text-shadow: 0 2px 24px #0008
+}
+
+.hero.has-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, #000000b8 0%, #00000070 45%, #00000030 100%), linear-gradient(0deg, #000000a0 0%, #0000 40%), linear-gradient(180deg, #00000090 0%, #0000 22%)
+}
+
+.hero.has-photo .kicker {
+  color: #fff
+}
+
+.hero.has-photo .kicker::before {
+  background: #fff
+}
+
+.hero.has-photo .btn.alt {
+  border-color: #fff;
+  color: #fff;
+  background: transparent
+}
+
+.hero.has-photo .btn.alt:hover {
+  background: #fff;
+  color: #111
+}
+
+.hero-photos {
+  position: absolute;
+  inset: 0;
+  overflow: hidden
+}
+
+.hero-photos img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  opacity: 0;
+  transition: opacity 1.4s ease
+}
+
+.hero-photos img.on {
+  opacity: 1;
+  animation: kenburns 12s ease-out forwards
+}
+
+@keyframes kenburns {
+  from {
+    scale: 1
+  }
+
+  to {
+    scale: 1.07
+  }
+}
+
+.hero-arrow {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  z-index: 3;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: #00000059;
+  color: #fff;
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color .2s
+}
+
+.hero-arrow:hover {
+  background: #000000a6
+}
+
+.hero-arrow.prev {
+  left: max(12px, env(safe-area-inset-left, 0px))
+}
+
+.hero-arrow.next {
+  right: max(12px, env(safe-area-inset-right, 0px))
+}
+
+/* Book direct strip */
+.book-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  margin-bottom: 32px;
+  padding: 14px 22px;
+  border: 2px solid #fff;
+  border-radius: 18px;
+  background: #0000008c;
+  backdrop-filter: blur(6px)
+}
+
+.book-strip .tag {
+  padding-right: 24px;
+  border-right: 1px solid #fff;
+  font: 700 1.7rem/1.15 Mulish, sans-serif;
+  letter-spacing: .02em;
+  text-transform: uppercase
+}
+
+.book-strip .tag span {
+  display: block;
+  font-weight: 400
+}
+
+.book-strip p {
+  flex: 1 1 260px;
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  max-width: none
+}
+
+.book-strip .btn {
+  background: transparent;
+  border-color: #fff;
+  color: #fff;
+  border-radius: 6px
+}
+
+.book-strip .btn:hover {
+  background: #fff;
+  color: #111
+}
+
+/* Menu bar sits clear over the photo, then turns solid after scrolling */
+body:has(.hero.has-photo) header {
+  position: fixed;
+  inset: 0 0 auto 0
+}
+
+body:has(.hero.has-photo) header:not(.solid) {
+  background: transparent;
+  border-bottom-color: transparent;
+  color: #fff
+}
+
+body:has(.hero.has-photo) header:not(.solid) .brand small {
+  color: #ffffffcc
+}
+
+body:has(.hero.has-photo) header {
+  transition: background-color .3s, border-color .3s
+}
+
+@media (max-width:640px) {
+  .hero.has-photo::before {
+    background: linear-gradient(0deg, #000000e6 0%, #000000a0 55%, #00000070 100%), linear-gradient(180deg, #00000099 0%, #0000 25%)
+  }
+
+  .hero.has-photo .hero-copy {
+    padding-block: 96px 20px
+  }
+
+  .hero.has-photo h1 {
+    font-size: clamp(2.2rem, 10vw, 2.8rem)
+  }
+
+  .hero-arrow {
+    display: none
+  }
+
+  .book-strip {
+    margin-bottom: 28px;
+    padding: 14px 16px
+  }
+
+  .book-strip .tag {
+    padding-right: 16px;
+    font-size: 1.3rem
+  }
+
+  .book-strip p {
+    font-size: 1.05rem
+  }
+
+  .book-strip .btn {
+    width: 100%
+  }
+}
+
+@media (max-width:360px) {
+  .brand small {
+    display: none
+  }
+
+  .brand {
+    font-size: 1.05rem
+  }
+}

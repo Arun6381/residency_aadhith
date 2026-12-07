@@ -14,6 +14,7 @@ export default function Footer() {
           <ul>
             <li><Link href="/">Home</Link></li>
             <li><Link href="/rooms/">Rooms</Link></li>
+            <li><Link href="/photogallarys/">Photo gallery</Link></li>
             <li><Link href="/about/">About us</Link></li>
             <li><Link href="/contact/">Contact us</Link></li>
           </ul>
