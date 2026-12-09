@@ -284,8 +284,23 @@ footer h4{margin-bottom:14px;color:var(--foot);font-size:1.35rem}
 footer ul{display:grid;gap:8px;margin:0;padding:0;list-style:none}
 footer a{text-decoration:none}
 footer a:hover{color:var(--foot)}
-.legal{padding-block:18px;border-top:1px solid #ffffff22;font-size:.8rem}
+.legal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 18px;
+  border-top: 1px solid #ffffff22;
+  font-size: .8rem
+}
 
+/* Footer credit: stack the two lines on small screens */
+@media (max-width:700px) {
+  .legal {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px
+  }
+}
 /* ---------- Animations ---------- */
 .hero .kicker,.hero h1,.hero p,.hero .row{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards}
 .hero h1{animation-delay:.12s}.hero p:not(.kicker){animation-delay:.26s}.hero .row{animation-delay:.4s}
